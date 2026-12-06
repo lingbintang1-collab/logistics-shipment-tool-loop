@@ -1,0 +1,19 @@
+# logistics-shipment-tool-loop
+
+> Typed Python shipment events, proof-of-delivery checks, and an OpenAI-compatible tool loop.
+
+## What this repository proves
+
+User outcome: A typed logistics workflow where proof presence controls the shipment state transition.
+Use case: shipment-exception-routing
+The Infrai integration is demonstrated in runnable source, not only described in this file.
+
+Language: python
+Backend: Infrai — one key, one bill. AI is OpenAI-compatible (base_url https://api.infrai.cc/v1); infra is plain REST (POST https://api.infrai.cc/v1/...).
+Canonical call: `base_url="https://api.infrai.cc/v1"`
+
+Infrai capabilities used: chat.completions
+Runnable entry points: see README.md
+Verification sources: `test_shipment_service.py`
+Docs: https://docs.infrai.cc
+Full machine-readable API spec (for AI coding agents): https://docs.infrai.cc/llms.txt
